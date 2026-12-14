@@ -20,7 +20,7 @@
 | **Genisom L1-W EDU** | [genisom_l1_w_edu.urdf](genisom_l1_w_edu/urdf/genisom_l1_w_edu.urdf) | [查看网格](genisom_l1_w_edu/meshes/) |
 | **Genisom L2** | [genisom_l2.urdf](genisom_l2/urdf/genisom_l2.urdf) | [查看网格](genisom_l2/meshes/) |
 | **Genisom L2-W** | [genisom_l2_w.urdf](genisom_l2_w/urdf/genisom_l2_w.urdf) | [查看网格](genisom_l2_w/meshes/) |
-| **Genisom L2-W Ultra** | [xg2_wheel_ultra.urdf](genisom_l2_w_ultra/urdf/xg2_wheel_ultra.urdf) | [查看网格](genisom_l2_w_ultra/meshes/) |
+| **Genisom L2-W Ultra** | [genisom_l2_w_ultra.urdf](genisom_l2_w_ultra/urdf/genisom_l2_w_ultra.urdf) | [查看网格](genisom_l2_w_ultra/meshes/) |
 | **Genisom M1** | [genisom_m1.urdf](genisom_m1/urdf/genisom_m1.urdf) | [查看网格](genisom_m1/meshes/) |
 
 ## 许可证

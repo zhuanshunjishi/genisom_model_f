@@ -6,7 +6,6 @@
   </p>
   <p>
     <a href="#models">Models</a> ·
-    <a href="#quick-start">Quick start</a> ·
     <a href="README_CN.md">简体中文</a>
   </p>
 </div>
@@ -23,24 +22,6 @@
 | **Genisom L2-W** | [genisom_l2_w.urdf](genisom_l2_w/urdf/genisom_l2_w.urdf) | [Browse meshes](genisom_l2_w/meshes/) |
 | **Genisom L2-W Ultra** | [xg2_wheel_ultra.urdf](genisom_l2_w_ultra/urdf/xg2_wheel_ultra.urdf) | [Browse meshes](genisom_l2_w_ultra/meshes/) |
 | **Genisom M1** | [genisom_m1.urdf](genisom_m1/urdf/genisom_m1.urdf) | [Browse meshes](genisom_m1/meshes/) |
-
-## Quick start
-
-1. Copy the directory for your robot. Keep `urdf/` and `meshes/` side by side so the URDF's `../meshes/` references resolve.
-2. Load the URDF in your simulator or visualization project. For ROS-based RViz or Gazebo projects that use `package://` URIs, update the mesh paths to point to your ROS package.
-
-### Load a model in MuJoCo
-
-With the `mujoco` Python package installed, run this example from the repository root. Use a URDF path from the table to load a different robot.
-
-```bash
-python3 - <<'PY'
-import mujoco
-
-model = mujoco.MjModel.from_xml_path("genisom_l1/urdf/genisom_l1.urdf")
-print(f"Loaded {model.njnt} joints")
-PY
-```
 
 ## License
 

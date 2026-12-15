@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com)
      Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
      For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
 <robot
@@ -44,14 +44,14 @@
         <box size="0.3 0.1535 0.15"/><!-- 注意：URDF中尺寸是全长 -->
       </geometry>
     </collision>
-    
+
     <collision>
       <origin xyz="0.27 0 0.03" rpy="1.5708 0 0"/>
       <geometry>
         <cylinder radius="0.065" length="0.15"/>
       </geometry>
     </collision>
-    
+
     <collision>
       <origin xyz="0.35 0 0.085" rpy="1.5708 0 0"/>
       <geometry>
@@ -65,7 +65,7 @@
          <cylinder radius="0.05" length="0.05"/>
       </geometry>
     </collision>
-    
+
     <collision name="base_side_left_collision">
       <origin xyz="0 0.0942 0.038" rpy="0.062 0 0"/>
       <geometry>
@@ -78,7 +78,7 @@
         <box size="0.176 0.04 0.041"/>
       </geometry>
     </collision>
-    
+
     <!-- <collision>
       <origin xyz="0.293 0 -0.06" rpy="0 0 0"/>
       <geometry>
@@ -379,7 +379,7 @@
     <visual>
       <origin
         xyz="0 0 0"
-        rpy="0 0 0" />       
+        rpy="0 0 0" />
       <geometry>
         <mesh
           filename="../meshes/FBL_HIP_LINK.STL" />
@@ -528,7 +528,7 @@
   </link>
   <joint
     name="FBL_FOOT_JOINT"
-    type="revolute">
+    type="continuous">
     <origin
       xyz="0 0 -0.218999"
       rpy="0 0 0" />
@@ -538,9 +538,7 @@
       link="FBL_FOOT_LINK" />
     <axis
       xyz="0 1 0" />
-<limit
-      lower="-99999"
-      upper="99999"
+    <limit
       effort="11"
       velocity="178" />
   </joint>
@@ -794,7 +792,7 @@
   </link>
   <joint
     name="FAR_FOOT_JOINT"
-    type="revolute">
+    type="continuous">
     <origin
       xyz="0 0 -0.218999"
       rpy="0 0 0" />
@@ -804,10 +802,8 @@
       link="FAR_FOOT_LINK" />
     <axis
       xyz="0 1 0" />
-<limit
-      lower="-99999"
-      upper="99999"
-     effort="11"
+    <limit
+      effort="11"
       velocity="178" />
   </joint>
   <link
@@ -1060,7 +1056,7 @@
   </link>
   <joint
     name="RAR_FOOT_JOINT"
-    type="revolute">
+    type="continuous">
     <origin
       xyz="0 0 -0.218999"
       rpy="0 0 0" />
@@ -1070,11 +1066,9 @@
       link="RAR_FOOT_LINK" />
     <axis
       xyz="0 1 0" />
-<limit
-      lower="-99999"
-      upper="99999"
-    effort="11"
-      velocity="178"/>
+    <limit
+      effort="11"
+      velocity="178" />
   </joint>
   <link
     name="RBL_ABAD_LINK">
@@ -1326,7 +1320,7 @@
   </link>
   <joint
     name="RBL_FOOT_JOINT"
-    type="revolute">
+    type="continuous">
     <origin
       xyz="0 0 -0.218999"
       rpy="0 0 0" />
@@ -1336,10 +1330,8 @@
       link="RBL_FOOT_LINK" />
     <axis
       xyz="0 1 0" />
-<limit
-      lower="-99999"
-      upper="99999"
-    effort="11"
+    <limit
+      effort="11"
       velocity="178" />
   </joint>
 
@@ -1362,7 +1354,7 @@
           izz="0" />
       </inertial>
       <visual>
-        <origin   
+        <origin
           xyz="0 0 0"
           rpy="0 0 0" />
         <geometry>
@@ -1393,7 +1385,7 @@
           izz="0" />
       </inertial>
       <visual>
-        <origin   
+        <origin
           xyz="0 0 0"
           rpy="0 0 0" />
         <geometry>
@@ -1463,7 +1455,7 @@
           izz="0" />
       </inertial>
       <visual>
-        <origin   
+        <origin
           xyz="0 0 0"
           rpy="0 0 0" />
         <geometry>
@@ -1515,7 +1507,7 @@
           izz="0" />
       </inertial>
       <visual>
-        <origin   
+        <origin
           xyz="0 0 0"
           rpy="0 0 0" />
         <geometry>
@@ -1548,4 +1540,3 @@
         velocity="0" />
     </joint>
 </robot>
-

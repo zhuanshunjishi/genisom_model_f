@@ -201,7 +201,7 @@
         <mesh
           filename="../meshes/R_IMX415_LINK.STL" />
       </geometry>
-    </collision> 
+    </collision>
 <!-- 后右补光灯 -->
     <collision>
       <origin
@@ -328,7 +328,7 @@
       velocity="16.75" />
   </joint>
 
-  <link 
+  <link
     name="FAR_ABAD_rotor_LINK">
     <inertial>
       <origin
@@ -355,7 +355,7 @@
     <parent
       link="BASE_LINK" />
     <child
-      link="FAR_ABAD_rotor_LINK" /> 
+      link="FAR_ABAD_rotor_LINK" />
   </joint>
 
   <link
@@ -527,11 +527,11 @@
         <box size="0.04 0.01 0.10"/>
       </geometry>
     </collision>
-   <collision>      
-      <origin xyz="0.0 -0.012 -0.19" rpy="0 0 0"/>      
-      <geometry>        
-      <box size="0.04 0.03 0.08"/>      
-      </geometry>    
+   <collision>
+      <origin xyz="0.0 -0.012 -0.19" rpy="0 0 0"/>
+      <geometry>
+      <box size="0.04 0.03 0.08"/>
+      </geometry>
     </collision>
     <collision>
       <origin
@@ -590,7 +590,7 @@
     name="FAR_KNEE_rotor_JOINT"
     type="fixed">
     <origin
-      xyz="0 -0.066334 -0.26"  
+      xyz="0 -0.066334 -0.26"
       rpy="0 0 0" />
     <parent
       link="FAR_HIP_LINK" />
@@ -640,7 +640,7 @@
 
   <joint
     name="FAR_FOOT_JOINT"
-    type="revolute">
+    type="continuous">
     <origin
       xyz="0 -0.0592 -0.28"
       rpy="0 0 0" />
@@ -651,8 +651,6 @@
     <axis
       xyz="0 1 0" />
     <limit
-      lower="-99999"
-      upper="99999"
       effort="28.68"
       velocity="110" />
   </joint>
@@ -679,7 +677,7 @@
     name="FAR_FOOT_rotor_JOINT"
     type="fixed">
     <origin
-      xyz="0 -0.037066 -0.28" 
+      xyz="0 -0.037066 -0.28"
       rpy="0 0 0" />
     <parent
       link="FAR_KNEE_LINK" />
@@ -769,7 +767,7 @@
     name="FBL_ABAD_rotor_JOINT"
     type="fixed">
     <origin
-      xyz="0.249866 0.065 0.0002"  
+      xyz="0.249866 0.065 0.0002"
       rpy="0 0 0" />
     <parent
       link="BASE_LINK" />
@@ -875,12 +873,12 @@
         izz="0.00001821" />
     </inertial>
   </link>
-  
+
   <joint
     name="FBL_HIP_rotor_JOINT"
     type="fixed">
     <origin
-      xyz="0.0575 0.061134 0"  
+      xyz="0.0575 0.061134 0"
       rpy="0 0 0" />
     <parent
       link="FBL_ABAD_LINK" />
@@ -946,11 +944,11 @@
         <box size="0.04 0.01 0.10"/>
       </geometry>
     </collision>
-   <collision>      
-      <origin xyz="0.0 0.012 -0.19" rpy="0 0 0"/>      
-      <geometry>        
-      <box size="0.04 0.03 0.08"/>      
-      </geometry>    
+   <collision>
+      <origin xyz="0.0 0.012 -0.19" rpy="0 0 0"/>
+      <geometry>
+      <box size="0.04 0.03 0.08"/>
+      </geometry>
     </collision>
     <collision>
       <origin
@@ -1009,7 +1007,7 @@
     name="FBL_KNEE_rotor_JOINT"
     type="fixed">
     <origin
-      xyz="0 0.066334 -0.26"  
+      xyz="0 0.066334 -0.26"
       rpy="0 0 0" />
     <parent
       link="FBL_HIP_LINK" />
@@ -1059,7 +1057,7 @@
 
   <joint
     name="FBL_FOOT_JOINT"
-    type="revolute">
+    type="continuous">
     <origin
       xyz="0 0.0592 -0.28"
       rpy="0 0 0" />
@@ -1070,8 +1068,6 @@
     <axis
       xyz="0 1 0" />
     <limit
-      lower="-99999"
-      upper="99999"
       effort="28.68"
       velocity="110" />
   </joint>
@@ -1098,7 +1094,7 @@
     name="FBL_FOOT_rotor_JOINT"
     type="fixed">
     <origin
-      xyz="0 0.037066 -0.28"   
+      xyz="0 0.037066 -0.28"
       rpy="0 0 0" />
     <parent
       link="FBL_KNEE_LINK" />
@@ -1188,7 +1184,7 @@
     name="RAR_ABAD_rotor_JOINT"
     type="fixed">
     <origin
-      xyz="-0.249866 -0.065 0.0002"  
+      xyz="-0.249866 -0.065 0.0002"
       rpy="0 0 0" />
     <parent
       link="BASE_LINK" />
@@ -1299,7 +1295,7 @@
     name="RAR_HIP_rotor_JOINT"
     type="fixed">
     <origin
-      xyz="-0.0575 -0.061134 0"   
+      xyz="-0.0575 -0.061134 0"
       rpy="0 0 0" />
     <parent
       link="RAR_ABAD_LINK" />
@@ -1365,11 +1361,11 @@
         <box size="0.04 0.01 0.10"/>
       </geometry>
     </collision>
-   <collision>      
-      <origin xyz="0.0 -0.012 -0.19" rpy="0 0 0"/>      
-      <geometry>        
-      <box size="0.04 0.03 0.08"/>      
-      </geometry>    
+   <collision>
+      <origin xyz="0.0 -0.012 -0.19" rpy="0 0 0"/>
+      <geometry>
+      <box size="0.04 0.03 0.08"/>
+      </geometry>
     </collision>
     <collision>
       <origin
@@ -1428,7 +1424,7 @@
     name="RAR_KNEE_rotor_JOINT"
     type="fixed">
     <origin
-      xyz="0 -0.066334 -0.26"   
+      xyz="0 -0.066334 -0.26"
       rpy="0 0 0" />
     <parent
       link="RAR_HIP_LINK" />
@@ -1478,7 +1474,7 @@
 
   <joint
     name="RAR_FOOT_JOINT"
-    type="revolute">
+    type="continuous">
     <origin
       xyz="0 -0.0592 -0.28"
       rpy="0 0 0" />
@@ -1489,8 +1485,6 @@
     <axis
       xyz="0 1 0" />
     <limit
-      lower="-99999"
-      upper="99999"
       effort="28.68"
       velocity="110" />
   </joint>
@@ -1517,7 +1511,7 @@
     name="RAR_FOOT_rotor_JOINT"
     type="fixed">
     <origin
-      xyz="0 -0.037066 -0.28" 
+      xyz="0 -0.037066 -0.28"
       rpy="0 0 0" />
     <parent
       link="RAR_KNEE_LINK" />
@@ -1607,7 +1601,7 @@
     name="RBL_ABAD_rotor_JOINT"
     type="fixed">
     <origin
-      xyz="-0.249866 0.065 0.0002"  
+      xyz="-0.249866 0.065 0.0002"
       rpy="0 0 0" />
     <parent
       link="BASE_LINK" />
@@ -1784,11 +1778,11 @@
         <box size="0.04 0.01 0.10"/>
       </geometry>
     </collision>
-   <collision>      
-      <origin xyz="0.0 0.012 -0.19" rpy="0 0 0"/>      
-      <geometry>        
-      <box size="0.04 0.03 0.08"/>      
-      </geometry>    
+   <collision>
+      <origin xyz="0.0 0.012 -0.19" rpy="0 0 0"/>
+      <geometry>
+      <box size="0.04 0.03 0.08"/>
+      </geometry>
     </collision>
     <collision>
       <origin
@@ -1847,7 +1841,7 @@
     name="RBL_KNEE_rotor_JOINT"
     type="fixed">
     <origin
-      xyz="0 0.066334 -0.26"   
+      xyz="0 0.066334 -0.26"
       rpy="0 0 0" />
     <parent
       link="RBL_HIP_LINK" />
@@ -1897,7 +1891,7 @@
 
   <joint
     name="RBL_FOOT_JOINT"
-    type="revolute">
+    type="continuous">
     <origin
       xyz="0 0.0592 -0.28"
       rpy="0 0 0" />
@@ -1908,8 +1902,6 @@
     <axis
       xyz="0 1 0" />
     <limit
-      lower="-99999"
-      upper="99999"
       effort="28.68"
       velocity="110" />
   </joint>
@@ -1936,7 +1928,7 @@
     name="RBL_FOOT_rotor_JOINT"
     type="fixed">
     <origin
-      xyz="0 0.037066 -0.28"   
+      xyz="0 0.037066 -0.28"
       rpy="0 0 0" />
     <parent
       link="RBL_KNEE_LINK" />

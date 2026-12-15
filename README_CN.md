@@ -1,6 +1,9 @@
 <div align="center">
   <h1>智身机器人 URDF 模型</h1>
-  <p>智身钢镚L1、智身钢镚L2 和智身铜锤M1 系列机器人的 URDF 文件和 STL 网格。</p>
+  <p>
+    本仓库提供智身（GENISOM-AI）四足机器人的 URDF 文件和网格资源。<br>
+    这些资源包括机器人的运动学结构描述和几何模型文件，可用于 RViz 可视化、Gazebo 仿真和系统集成项目。
+  </p>
   <p>
     <a href="LICENSE"><img alt="BSD 3-Clause 许可证" src="https://img.shields.io/badge/license-BSD%203--Clause-blue?style=flat-square"></a>
   </p>

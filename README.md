@@ -1,6 +1,9 @@
 <div align="center">
   <h1>GENISOM AI URDF Models</h1>
-  <p>URDF files and STL meshes for the GENISOM AI L1, L2, and M1 series.</p>
+  <p>
+    This repository provides the URDF and mesh resources for the GENISOM-AI quadruped robot.<br>
+    It contains the robot’s kinematic structure descriptions and geometric files, suitable for use in simulation (RViz, Gazebo) and integration projects.
+  </p>
   <p>
     <a href="LICENSE"><img alt="BSD 3-Clause License" src="https://img.shields.io/badge/license-BSD%203--Clause-blue?style=flat-square"></a>
   </p>

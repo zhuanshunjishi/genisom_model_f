@@ -1,7 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com)
-     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
-     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
 <robot
   name="genisom_l1">
   <mujoco><compiler strippath="false" fusestatic="false" discardvisual="false"/></mujoco>
@@ -40,73 +37,65 @@
         xyz="0 0 0.0115135"
         rpy="0 0 0" />
       <geometry>
-        <box size="0.253994 0.132 0.117"/><!-- 注意：URDF中尺寸是全长 -->
+        <box size="0.253994 0.132 0.117"/>
       </geometry>
     </collision>
-
 <collision>
       <origin
         xyz="0.00000156308 0.0872396 -0.000473825"
         rpy="0 0 0" />
       <geometry>
-        <box size="0.249997 0.0424727 0.0930500"/><!-- 注意：URDF中尺寸是全长 -->
+        <box size="0.249997 0.0424727 0.0930500"/>
       </geometry>
     </collision>
-
 <collision>
       <origin
         xyz="0.00000156308 -0.0872396 -0.000473825"
         rpy="0 0 0" />
       <geometry>
-        <box size="0.249997 0.0424727 0.0930500"/><!-- 注意：URDF中尺寸是全长 -->
+        <box size="0.249997 0.0424727 0.0930500"/>
       </geometry>
     </collision>
-
 <collision>
       <origin
         xyz="0.163751 0 0.0670716"
         rpy="0 -0.227119 0" />
       <geometry>
-        <box size="0.067077 0.08575 0.0178499"/><!-- 注意：URDF中尺寸是全长 -->
+        <box size="0.067077 0.08575 0.0178499"/>
       </geometry>
     </collision>
-
 <collision>
       <origin
         xyz="0.236525 0 0.0215617"
         rpy="0 0 0" />
       <geometry>
-        <box size="0.0219867 0.098 0.0650513"/><!-- 注意：URDF中尺寸是全长 -->
+        <box size="0.0219867 0.098 0.0650513"/>
       </geometry>
     </collision>
-
 <collision>
       <origin
         xyz="-0.187319 0 0.0634510"
         rpy="0 0 0" />
       <geometry>
-        <box size="0.120645 0.108 0.0131496"/><!-- 注意：URDF中尺寸是全长 -->
+        <box size="0.120645 0.108 0.0131496"/>
       </geometry>
     </collision>
-
 <collision>
       <origin
         xyz="0.250067 0 -0.0257058"
         rpy="0 0 0" />
       <geometry>
-        <box size="0.0465920 0.165500 0.0465920"/><!-- 注意：URDF中尺寸是全长 -->
+        <box size="0.0465920 0.165500 0.0465920"/>
       </geometry>
     </collision>
-
 <collision>
       <origin
         xyz="-0.249972 0 0.00961266"
         rpy="0 0 0" />
       <geometry>
-        <box size="0.0259684 0.107500 0.0945270"/><!-- 注意：URDF中尺寸是全长 -->
+        <box size="0.0259684 0.107500 0.0945270"/>
       </geometry>
     </collision>
-
   </link>
   <link
     name="FBL_ABAD_LINK">
@@ -322,11 +311,10 @@
           rgba="0.75294 0.75294 0.75294 1" />
       </material>
     </visual>
-
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <sphere radius="0.029987885782226"/><!-- 注意：URDF中尺寸是全长 -->
+        <sphere radius="0.029987885782226"/>
       </geometry>
     </collision>
   </link>
@@ -557,14 +545,12 @@
           rgba="0.75294 0.75294 0.75294 1" />
       </material>
     </visual>
-
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <sphere radius="0.029948884899202"/><!-- 注意：URDF中尺寸是全长 -->
+        <sphere radius="0.029948884899202"/>
       </geometry>
     </collision>
-
   </link>
   <joint
     name="FAR_FOOT_JOINT"
@@ -793,14 +779,12 @@
           rgba="0.75294 0.75294 0.75294 1" />
       </material>
     </visual>
-
   <collision>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <sphere radius="0.029993359747616"/><!-- 注意：URDF中尺寸是全长 -->
+        <sphere radius="0.029993359747616"/>
       </geometry>
     </collision>
-
   </link>
   <joint
     name="RAR_FOOT_JOINT"
@@ -1029,14 +1013,12 @@
           rgba="0.75294 0.75294 0.75294 1" />
       </material>
     </visual>
-
    <collision>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <sphere radius="0.029942508115674"/><!-- 注意：URDF中尺寸是全长 -->
+        <sphere radius="0.029942508115674"/>
       </geometry>
     </collision>
-
   </link>
   <joint
     name="RBL_FOOT_JOINT"
@@ -1051,7 +1033,6 @@
     <axis
       xyz="0 0 0" />
   </joint>
-
 <link
 name="FRONT_CAM_LINK">
     <inertial>
@@ -1082,15 +1063,6 @@ name="FRONT_CAM_LINK">
           rgba="0.75294 0.75294 0.75294 1" />
       </material>
     </visual>
-    <!-- <collision>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
-      <geometry>
-        <mesh
-          filename="../meshes/FRONT_CAM_LINK.STL" />
-      </geometry>
-    </collision> -->
   </link>
   <joint
     name="FRONT_CAM_JOINT"
@@ -1105,7 +1077,6 @@ name="FRONT_CAM_LINK">
     <axis
       xyz="0 0 0" />
   </joint>
-
 <link
 name="IMU_LINK">
     <inertial>
@@ -1136,15 +1107,6 @@ name="IMU_LINK">
           rgba="0.75294 0.75294 0.75294 1" />
       </material>
     </visual>
-    <!-- <collision>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
-      <geometry>
-        <mesh
-          filename="../meshes/IMU_LINK.STL" />
-      </geometry>
-    </collision> -->
   </link>
   <joint
     name="IMU_JOINT"
@@ -1159,6 +1121,4 @@ name="IMU_LINK">
     <axis
       xyz="0 0 0" />
   </joint>
-
-
 </robot>

@@ -1,7 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com)
-     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
-     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
 <robot
   name="genisom_l2">
   <mujoco>
@@ -37,35 +34,30 @@
           rgba="0.75294 0.75294 0.75294 1" />
       </material>
     </visual>
-      <!-- 碰撞部分：多个简单几何体 -->
  <collision>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
-        <box size="0.3 0.1535 0.15"/><!-- 注意：URDF中尺寸是全长 -->
+        <box size="0.3 0.1535 0.15"/>
       </geometry>
     </collision>
-
     <collision>
       <origin xyz="0.27 0 0.03" rpy="1.5708 0 0"/>
       <geometry>
         <cylinder radius="0.065" length="0.15"/>
       </geometry>
     </collision>
-
     <collision>
       <origin xyz="0.35 0 0.085" rpy="1.5708 0 0"/>
       <geometry>
          <cylinder radius="0.006" length="0.1"/>
       </geometry>
     </collision>
-
     <collision>
       <origin xyz="-0.23 0 0.04" rpy="1.5708 0 0"/>
       <geometry>
          <cylinder radius="0.05" length="0.05"/>
       </geometry>
     </collision>
-
     <collision name="base_side_left_collision">
       <origin xyz="0 0.0942 0.038" rpy="0.062 0 0"/>
       <geometry>
@@ -78,13 +70,6 @@
         <box size="0.176 0.04 0.041"/>
       </geometry>
     </collision>
-
-    <!-- <collision>
-      <origin xyz="0.293 0 -0.06" rpy="0 0 0"/>
-      <geometry>
-        <sphere radius="0.047"/>
-      </geometry>
-    </collision> -->
     <collision name="base_mid_roof_collision">
       <origin xyz="0 0 0.0755" rpy="0 0 0"/>
       <geometry>
@@ -302,15 +287,6 @@
           rgba="0.75294 0.75294 0.75294 1" />
       </material>
     </visual>
-    <!-- <collision>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
-      <geometry>
-        <mesh
-          filename="../meshes/FAR_ABAD_LINK.STL" />
-      </geometry>
-    </collision> -->
     <collision name="FAR_abad_motor_band_collision">
       <origin xyz="-0.0565 0 0" rpy="0 1.57079632679 0"/>
       <geometry>
@@ -510,14 +486,12 @@
           rgba="0.75294 0.75294 0.75294 1" />
       </material>
     </visual>
-
     <collision>
       <origin xyz="-0.002750 0 -0.005320" rpy="0 0 0"/>
       <geometry>
-        <sphere radius="0.029980"/><!-- 注意：URDF中尺寸是全长 -->
+        <sphere radius="0.029980"/>
       </geometry>
     </collision>
-
   </link>
   <joint
     name="FAR_FOOT_JOINT"
@@ -562,15 +536,6 @@
           rgba="0.75294 0.75294 0.75294 1" />
       </material>
     </visual>
-    <!-- <collision>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
-      <geometry>
-        <mesh
-          filename="../meshes/FBL_ABAD_LINK.STL" />
-      </geometry>
-    </collision> -->
     <collision name="FBL_abad_motor_band_collision">
       <origin xyz="-0.0565 0 0" rpy="0 1.57079632679 0"/>
       <geometry>
@@ -770,11 +735,10 @@
           rgba="0.75294 0.75294 0.75294 1" />
       </material>
     </visual>
-
     <collision>
       <origin xyz="-0.002750 0 -0.005320" rpy="0 0 0"/>
       <geometry>
-        <sphere radius="0.029980"/><!-- 注意：URDF中尺寸是全长 -->
+        <sphere radius="0.029980"/>
       </geometry>
     </collision>
   </link>
@@ -821,15 +785,6 @@
           rgba="0.75294 0.75294 0.75294 1" />
       </material>
     </visual>
-    <!-- <collision>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
-      <geometry>
-        <mesh
-          filename="../meshes/RAR_ABAD_LINK.STL" />
-      </geometry>
-    </collision> -->
     <collision name="RAR_abad_motor_band_collision">
       <origin xyz="0.0565 0 0" rpy="0 1.57079632679 0"/>
       <geometry>
@@ -1029,14 +984,12 @@
           rgba="0.75294 0.75294 0.75294 1" />
       </material>
     </visual>
-
   <collision>
       <origin xyz="-0.002750 0 -0.005320" rpy="0 0 0"/>
       <geometry>
-        <sphere radius="0.029980"/><!-- 注意：URDF中尺寸是全长 -->
+        <sphere radius="0.029980"/>
       </geometry>
     </collision>
-
   </link>
   <joint
     name="RAR_FOOT_JOINT"
@@ -1081,15 +1034,6 @@
           rgba="0.75294 0.75294 0.75294 1" />
       </material>
     </visual>
-    <!-- <collision>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
-      <geometry>
-        <mesh
-          filename="../meshes/RBL_ABAD_LINK.STL" />
-      </geometry>
-    </collision> -->
     <collision name="RBL_abad_motor_band_collision">
       <origin xyz="0.0565 0 0" rpy="0 1.57079632679 0"/>
       <geometry>
@@ -1289,14 +1233,12 @@
           rgba="0.75294 0.75294 0.75294 1" />
       </material>
     </visual>
-
    <collision>
       <origin xyz="-0.002750 0 -0.005320" rpy="0 0 0"/>
       <geometry>
-        <sphere radius="0.029980"/><!-- 注意：URDF中尺寸是全长 -->
+        <sphere radius="0.029980"/>
       </geometry>
     </collision>
-
   </link>
   <joint
     name="RBL_FOOT_JOINT"
@@ -1311,9 +1253,6 @@
     <axis
       xyz="0 0 0" />
   </joint>
-
-
-  <!-- ===== UWB + 前双目 (从 l2_w 引入) ===== -->
   <link
         name="L_STCAM_LINK">
         <inertial>
@@ -1461,9 +1400,6 @@
           effort="0"
           velocity="0" />
       </joint>
-
-
-  <!-- ===== IMU (从 ultra 引入) ===== -->
   <link
       name="IMU_LINK">
       <inertial>
